@@ -20,7 +20,7 @@ Google과 Adobe가 공동 개발한 오픈소스 폰트 [Noto Sans KR(본고딕)
 
 Spec: 한글 11,172자 전체 지원 / 영문자, 숫자 지원 / Noto Sans KR가 지원하는 특수문자 지원
 
-#### 화양 원명조 잔(HWYWonSerif-Zan)
+### 화양 원명조 잔(HWYWonSerif-Zan)
 
 화양 원명조에서 글리프를 더 깎아 연출 전용으로 설계한 글꼴.
 
