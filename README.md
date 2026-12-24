@@ -1,15 +1,15 @@
 # HYP Fonts
 
-**HY Project**의 폰트 저장소입니다. 공포 게임「과거의 추억」(Memories of the Past)을 위해 만든 글꼴, 옛한글 비트맵 글꼴, 인공어 정화어(Zhenkha'yu)의 표준 글꼴을 배포합니다.
+**HY Project**의 폰트 저장소입니다. 공포 게임「과거의 추억」(Memories of the Past)을 위해 만든 글꼴, 게임「깜냥」(Kkamnyang)에 쓰는 옛한글 비트맵 글꼴, 인공어 정화어(Zhenkha'yu)의 표준 글꼴을 배포합니다.
 
-> **다운로드는 [Releases](https://github.com/HY-Project/HYPFonts/releases/latest)에서 받을 수 있습니다.** 화양 중세비트14와 Zhenkha'yu Standard는 릴리스 준비 중입니다.
+> **다운로드는 [Releases](https://github.com/HY-Project/HYPFonts/releases/latest)에서 받을 수 있습니다.**
 > English description is [below](#english).
 
 | 글꼴 | 파일 | 용도 |
 |---|---|---|
 | 화양 원명조 (HYPWonSerif) | `HYPWonSerif-Regular.otf`, `HYPWonSerif-Bold.otf` | 제목, 짧은 본문 |
 | 화양 원명조 잔 (HYPWonSerif Zan) | `HYPWonSerif-ZanRegular.otf`, `HYPWonSerif-ZanBold.otf` | 제목, 연출 전용 |
-| 화양 중세비트14 (HYPMidKoBit14) | `HYPMidKoBit14.ttf`, `HYPMidKoBit14.woff2` | 옛한글, 비트맵 화면 |
+| 화양 중세비트14 (HYPMidKoBit14) | `HYPMidKoBit14.ttf`, `HYPMidKoBit14.woff2` | 옛한글, 게임「깜냥」의 글꼴 |
 | Zhenkha'yu Standard Sans (HYPZhenkhaStdSans) | `HYPZhenkhaStdSans-Regular.ttf`, `.otf`, `.woff2` | 정화어 본문, 작은 글씨 |
 | Zhenkha'yu Standard Serif (HYPZhenkhaStdSerif) | `HYPZhenkhaStdSerif-Regular.ttf`, `.otf`, `.woff2` | 정화어 본문, 제목 |
 
@@ -42,6 +42,8 @@ Google과 Adobe가 함께 만든 오픈소스 명조체 [Noto Serif KR(본명조
 - 커닝, 세로쓰기 대체 글리프 같은 OpenType 기능은 없습니다.
 
 ### 화양 중세비트14 (HYPMidKoBit14)
+
+> HY Project의 도트 횡스크롤 플랫포머 게임 [「깜냥」(Kkamnyang)](https://github.com/HY-Project/Kkamnyang)에서 쓰는 글꼴입니다.
 
 ![화양 중세비트14로 쓴 훈민정음 언해와 용비어천가](images/midko-specimen.png)
 
@@ -95,10 +97,11 @@ Copyright © 2026 HY Project
 
 ## 변경 내역
 
-### 다음 릴리스 (준비 중)
+### v1.002 (2026-12-24)
 
-- 옛한글 비트맵 글꼴 **화양 중세비트14**(`HYPMidKoBit14`)를 더했습니다.
+- 게임「깜냥」에서 쓰는 옛한글 비트맵 글꼴 **화양 중세비트14**(`HYPMidKoBit14`)를 더했습니다.
 - 정화어 표준 글꼴 **Zhenkha'yu Standard Sans**(`HYPZhenkhaStdSans`)와 **Zhenkha'yu Standard Serif**(`HYPZhenkhaStdSerif`)를 더했습니다.
+- 화양 원명조와 화양 원명조 잔은 v1.001과 같은 파일입니다.
 
 ### v1.001 (2026-11-30)
 
@@ -115,9 +118,9 @@ Copyright © 2026 HY Project
 
 ## English
 
-**HYP Fonts** is the font repository of **HY Project**. It has the typefaces made for the horror game *Memories of the Past* (「과거의 추억」), a bitmap font for Old Hangul, and the standard typefaces of the constructed language Zhenkha'yu (정화어).
+**HYP Fonts** is the font repository of **HY Project**. It has the typefaces made for the horror game *Memories of the Past* (「과거의 추억」), the Old Hangul bitmap font used in the game *Kkamnyang* (「깜냥」), and the standard typefaces of the constructed language Zhenkha'yu (정화어).
 
-**Download the fonts from [Releases](https://github.com/HY-Project/HYPFonts/releases/latest).** HYPMidKoBit14 and Zhenkha'yu Standard are being prepared for release.
+**Download the fonts from [Releases](https://github.com/HY-Project/HYPFonts/releases/latest).**
 
 ### Why "Hwayang"?
 
@@ -130,7 +133,7 @@ The name comes from Hwayang High School (花様高等学校), where *Memories of
 
 Both HYPWonSerif families cover all 11,172 modern Hangul syllables, Hangul Jamo, Latin, digits, and the Hanja and symbols of Noto Serif KR (24,809 glyphs per font). The files are CFF-based OpenType (`.otf`), and they have no OpenType features such as kerning.
 
-- **HYPMidKoBit14 (화양 중세비트14)**: Regular. [Galmuri14](https://github.com/quiple/galmuri), a bitmap font by Lee Minseo (quiple), extended with Old Hangul: every conjoining jamo (U+1100–11FF, U+A960–A97C, U+D7B0–D7FB) and the tone marks U+302E–302F, so that 15th-century Korean texts can be typeset. It also has all 11,172 modern syllables and all 4,888 hanja of KS X 1001; the hanja that Galmuri14 lacks were adapted from [GNU Unifont](https://unifoundry.com/unifont/). It is sharpest at 15 px and its multiples. Old Hangul needs an application that supports the OpenType features `ccmp`, `ljmo`, `vjmo` and `tjmo`.
+- **HYPMidKoBit14 (화양 중세비트14)**: Regular. The typeface of [*Kkamnyang*](https://github.com/HY-Project/Kkamnyang) (「깜냥」), HY Project's pixel-art side-scrolling platformer. It is [Galmuri14](https://github.com/quiple/galmuri), a bitmap font by Lee Minseo (quiple), extended with Old Hangul: every conjoining jamo (U+1100–11FF, U+A960–A97C, U+D7B0–D7FB) and the tone marks U+302E–302F, so that 15th-century Korean texts can be typeset. It also has all 11,172 modern syllables and all 4,888 hanja of KS X 1001; the hanja that Galmuri14 lacks were adapted from [GNU Unifont](https://unifoundry.com/unifont/). It is sharpest at 15 px and its multiples. Old Hangul needs an application that supports the OpenType features `ccmp`, `ljmo`, `vjmo` and `tjmo`.
 - **Zhenkha'yu Standard Sans (HYPZhenkhaStdSans)** and **Zhenkha'yu Standard Serif (HYPZhenkhaStdSerif)**: Regular. The standard typefaces of the constructed language Zhenkha'yu, based on [Noto Sans CJK and Noto Serif CJK](https://github.com/notofonts/noto-cjk). Zhenkha'yu writes its Sino-Xenic roots in *Shinkanji*, forms between Chinese simplified characters and Japanese shinjitai, and its endings and loanwords in *Yuiji*, an alphabet that pictures the mouth, the tongue and the airflow. Yuiji (124 characters) is in the Private Use Area at U+F2A00–F2AFF, so it is only visible with these fonts. Nine Shinkanji that Unicode does not have are at U+100000–100008. Each font has 4,746 characters, including 3,115 Hanja, Latin, Cyrillic, Greek and kana, but **no Hangul**. Horizontal and vertical writing are both supported.
 
 ### Installing
