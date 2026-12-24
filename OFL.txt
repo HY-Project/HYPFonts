@@ -1,5 +1,8 @@
-Copyright 2026 HY Project (HYPWonSerif, HYPWonSerif Zan).
-Copyright 2017-2024 Adobe (http://www.adobe.com/) (Noto Serif KR, the original font).
+Copyright 2026 HY Project (HYPWonSerif, HYPWonSerif Zan, HYPMidKoBit14, HYPZhenkhaStdSans, HYPZhenkhaStdSerif).
+Copyright 2017-2024 Adobe (http://www.adobe.com/) (Noto Serif KR, the original font of HYPWonSerif and HYPWonSerif Zan; Noto Serif CJK JP, Noto Serif JP and Noto Serif SC, the original fonts of HYPZhenkhaStdSerif).
+Copyright 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source' (Noto Sans CJK JP, Noto Sans JP and Noto Sans SC, the original fonts of HYPZhenkhaStdSans).
+Copyright (c) 2019-2025 Lee Minseo (quiple@quiple.dev) (Galmuri14, the original font of HYPMidKoBit14).
+Copyright (C) 1998-2026 Roman Czyborra, Paul Hardy, Qianqian Fang, Andrew Miller, Johnnie Weaver, David Corbett, Ælla Chiana Moskopp, Rebecca Bettencourt, Minseo Lee, Ho-Seok Ee, et al. (GNU Unifont, source of the supplementary hanja of HYPMidKoBit14, used under the SIL OFL 1.1).
 
 This Font Software is licensed under the SIL Open Font License,
 Version 1.1.
